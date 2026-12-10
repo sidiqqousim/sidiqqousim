@@ -1,12 +1,12 @@
 # Sidiq Muhammad Qousim: Portfolio Website
 
-A single-page portfolio for **Sidiq Muhammad Qousim**: Computer Engineer, Web Developer, ICT Consultant and Arabic Tutor, based in Ibadan, Oyo State, Nigeria. Sidiq is the founder and CEO of IRFC-ICT (established 2016) and has over five years of IT teaching experience.
+A single-page portfolio for **Sidiq Muhammad Qousim**: Computer Engineer, Web, WordPress & Shopify Developer, ICT Consultant, Arabic Tutor and Translator, based in Ibadan, Oyo State, Nigeria. Sidiq is the founder and CEO of IRFC-ICT (established 2016), Microsoft 365 Certified, and has over five years of IT teaching experience.
 
 The site presents his services, skills, live projects, experience, certification and contact details in one fast, responsive page.
 
 ## Page structure
 
-Hero → Key facts → About (and What I Do) → Skills → Featured Projects → Experience → Education, Certification and Languages → Why Work With Me → Contact
+Hero → Key facts → About (and What I Do) → Skills → Featured Projects → Experience → Publication → Education, Certification and Languages → Why Work With Me → Contact
 
 The first three projects a visitor sees are the School Management System, ToyeenCrestTech and HTML Learner, so a recruiter sees different kinds of work straight away.
 
@@ -28,6 +28,7 @@ The first three projects a visitor sees are the School Management System, Toyeen
 - Automatic light and dark theme based on the visitor's system setting
 - Real screenshots for the School Management System, HTML Learner and No-Code Tutorial, shown in browser frames with a click-to-enlarge preview
 - CSS-drawn browser mockups for the projects that do not have screenshots yet (ToyeenCrestTech, IRFC-ICT, Mahadul-Hudal Al-Adabii)
+- Publication section for the book *Artificial Intelligence Made Simple* (the cover is a CSS-drawn placeholder; swap in the real cover image when available)
 - Dropdown menu with a colour and icon for each section
 - Sticky navigation with smooth scrolling
 - One-tap email, WhatsApp and copy-email contact actions
@@ -85,49 +86,6 @@ Current versions of Chrome, Edge, Firefox and Safari, on desktop and mobile.
 - **Email:** irfcict@gmail.com
 - **Phone / WhatsApp:** 08117613997 / 07069178114
 - **Website:** www.irfc-ict.com.ng
-
-## License
-
-© Sidiq Muhammad Qousim. All rights reserved.3. Open it in any browser to preview it locally. No server is required.
-
-## Customising the content
-
-Everything lives in `index.html`.
-
-- **Colours:** edit the variables at the top of the `<style>` block (`--brand`, `--accent`, `--bg`, and so on). Dark-mode values are in the two dark blocks right below.
-- **Text:** each section is marked with a comment such as `<!-- ABOUT -->` or `<!-- PROJECTS -->`.
-- **Adding a project:** copy an existing `<article class="card">` block, change the URL text, title, description and link, and pick a mockup class (`m-school`, `m-toy`, `m-html`, `m-irfc`, `m-nocode`, `m-mahad`) or build a new one.
-- **Contact details:** search for `irfcict@gmail.com` and `2348117613997` and update them if they change.
-- **Mockup placeholder text:** the sample numbers in the School Management mockup (for example "1,240 Students") and the headline in the ToyeenCrestTech mockup are placeholders. Replace them with real details if you prefer.
-
-## Deployment
-
-Any static host works. Since the other projects use Firebase, here is the Firebase Hosting route:
-
-```bash
-npm install -g firebase-tools
-firebase login
-firebase init hosting     # choose a public folder, e.g. "public", single-page app: No
-# put index.html inside the public folder
-firebase deploy
-```
-
-Other options:
-
-- **GitHub Pages:** push `index.html` to a repository, then enable Pages in the repository settings.
-- **Netlify or Vercel:** drag and drop the folder, or connect the repository.
-- **Custom domain:** add it in your host's dashboard (for example a `.com.ng` domain) and follow its DNS instructions.
-
-## Browser support
-
-Current versions of Chrome, Edge, Firefox and Safari, on desktop and mobile.
-
-## Contact
-
-- **Name:** Sidiq Muhammad Qousim
-- **Location:** Ibadan, Nigeria
-- **Email:** irfcict@gmail.com
-- **Phone / WhatsApp:** +234 811 761 3997
 
 ## License
 
